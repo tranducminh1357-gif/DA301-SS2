@@ -1,0 +1,26 @@
+﻿Order_ID,Order_Date,Store_ID,Customer_ID,Product_Category,Product_Name,Sales_Channel,Quantity,Unit_Price_VND,Discount_Pct,Net_Amount_VND,Error_Code,Error_Detail
+ORD_10012,2024-10-09,FPT_024,,Phu kien,Tai nghe AirPods Pro 2,Online_Web,2,5690000,10,10242000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10023,2024-10-15,FPT_012,CUST_1374,Dien thoai,  OPPO Reno 11  ,POS_Store,1,9990000,15,8491500,ERR_03,Tên sản phẩm chứa khoảng trắng thừa đầu/cuối (cần trim)
+ORD_10045,2024-10-30,FPT_020,,Gia dung thong minh,Noi chien khong dau Philips,Online_Web,2,2990000,0,5980000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10050,2024-10-18,FPT_022,CUST_1170,Gia dung thong minh,Noi chien khong dau Philips,POS_Store,-1,2990000,0,-2990000,ERR_04,"Số lượng bán không hợp lệ (Quantity = -1 <= 0, trả hàng)"
+ORD_10067,2024-10-09,FPT_016,CUST_1226,Tablet,  iPad Air 5 M1  ,POS_Store,1,14990000,15,12741500,ERR_03,Tên sản phẩm chứa khoảng trắng thừa đầu/cuối (cần trim)
+ORD_10077,2024-10-14,FPT_992,CUST_1130,Phu kien,Chuot Logitech M331,POS_Store,4,350000,5,1330000,ERR_05,Mã chi nhánh FPT_992 không tồn tại trong store_master (vi phạm khóa ngoại)
+ORD_10088,2024-10-24,FPT_015,,Gia dung thong minh,Noi chien khong dau Philips,Telesales,1,2990000,0,2990000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10105,2024-10-08,FPT_022,CUST_1089,Laptop,Dell Inspiron 15,POS_Store,1,15990000,85,2398500,ERR_04,Tỷ lệ chiết khấu vượt ngưỡng 50% (Discount_Pct = 85%)
+ORD_10134,2024-10-23,FPT_004,CUST_1052,Dien thoai,  OPPO Reno 11  ,Shopee_Mall,2,9990000,0,19980000,ERR_03,Tên sản phẩm chứa khoảng trắng thừa đầu/cuối (cần trim)
+ORD_10142,2024-10-10,FPT_010,,Tablet,iPad Air 5 M1,Shopee_Mall,5,14990000,0,74950000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10160,2024-10-28,FPT_019,CUST_1120,Gia dung thong minh,Robot hut bui Dreame D9,Telesales,-1,6490000,0,-6490000,ERR_04,"Số lượng bán không hợp lệ (Quantity = -1 <= 0, trả hàng)"
+ORD_10185,2024-10-07,FPT_990,CUST_1155,Laptop,Lenovo IdeaPad Slim 3,Online_Web,1,12490000,0,12490000,ERR_05,Mã chi nhánh FPT_990 không tồn tại trong store_master (vi phạm khóa ngoại)
+ORD_10198,2024-10-21,FPT_027,CUST_1047,Dien thoai,  Xiaomi 14 5G  ,Shopee_Mall,1,18990000,5,18040500,ERR_03,Tên sản phẩm chứa khoảng trắng thừa đầu/cuối (cần trim)
+ORD_10210,2024-10-14,FPT_024,,Gia dung thong minh,Robot hut bui Dreame D9,Online_Web,1,6490000,5,6165500,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10240,2024-10-15,FPT_020,CUST_1190,Phu kien,Tai nghe AirPods Pro 2,Telesales,1,5690000,85,853500,ERR_04,Tỷ lệ chiết khấu vượt ngưỡng 50% (Discount_Pct = 85%)
+ORD_10275,2024-10-19,FPT_004,,Tablet,iPad Air 5 M1,POS_Store,4,14990000,10,53964000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10289,2024-10-23,FPT_004,CUST_1242,Laptop,  MacBook Air M2 13 inch  ,POS_Store,1,24990000,15,21241500,ERR_03,Tên sản phẩm chứa khoảng trắng thừa đầu/cuối (cần trim)
+ORD_10290,2024-10-06,FPT_018,CUST_1209,Laptop,MacBook Air M2 13 inch,Shopee_Mall,-1,24990000,5,-23740500,ERR_04,"Số lượng bán không hợp lệ (Quantity = -1 <= 0, trả hàng)"
+ORD_10315,2024-10-01,FPT_990,CUST_1153,Laptop,Asus TUF Gaming F15,Shopee_Mall,1,19490000,15,16566500,ERR_05,Mã chi nhánh FPT_990 không tồn tại trong store_master (vi phạm khóa ngoại)
+ORD_10330,2024-10-30,FPT_016,,Laptop,Asus TUF Gaming F15,Telesales,1,19490000,0,19490000,ERR_02,Khuyết thiếu mã định danh khách hàng (Customer_ID null)
+ORD_10016,2024-10-05,FPT_025,CUST_1066,Phu kien,Tai nghe AirPods Pro 2,Shopee_Mall,1,5690000,10,5121000,ERR_01,Trùng lặp hoàn toàn với bản ghi trước (Duplicate row)
+ORD_10061,2024-10-21,FPT_015,CUST_1295,Phu kien,Tai nghe AirPods Pro 2,Online_Web,1,5690000,15,4836500,ERR_01,Trùng lặp hoàn toàn với bản ghi trước (Duplicate row)
+ORD_10121,2024-10-08,FPT_018,CUST_1059,Gia dung thong minh,Robot hut bui Dreame D9,Shopee_Mall,1,6490000,0,6490000,ERR_01,Trùng lặp hoàn toàn với bản ghi trước (Duplicate row)
+ORD_10201,2024-10-15,FPT_002,CUST_1225,Dien thoai,Samsung Galaxy S24 Ultra,Online_Web,1,28990000,0,28990000,ERR_01,Trùng lặp hoàn toàn với bản ghi trước (Duplicate row)
+ORD_10311,2024-10-30,FPT_030,CUST_1242,Dien thoai,iPhone 15 Pro Max 256GB,POS_Store,3,31990000,0,95970000,ERR_01,Trùng lặp hoàn toàn với bản ghi trước (Duplicate row)
